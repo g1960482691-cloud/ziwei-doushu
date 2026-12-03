@@ -1,10 +1,1 @@
-## 改了什么、为什么
-
-<!-- 一两句话说清楚。关联的 issue 写成 #编号 -->
-
-## 自查
-
-- [ ] 本地跑过 `npm run typecheck` 和 `npm test`，都通过
-- [ ] 改了排盘结果的，附上对照证据（出处，或其他排盘软件的截图），并在 `scripts/regression/` 加了回归测试、登记到 `package.json` 的 `test`
-- [ ] 一个 PR 只做一件事
-- [ ] 没有提交 `.env.local`、密钥、他人的出生信息等隐私数据
+IyMg5pS55LqG5LuA5LmI44CB5Li65LuA5LmIDQoNCjwhLS0g5LiA5Lik5Y+l6K+d6K+05riF5qWa44CC5YWz6IGU55qEIGlzc3VlIOWGmeaIkCAj57yW5Y+3IC0tPg0KDQojIyDoh6rmn6UNCg0KLSBbIF0g5pys5Zyw6LeR6L+HIGBucG0gcnVuIHR5cGVjaGVja2Ag5ZKMIGBucG0gdGVzdGDvvIzpg73pgJrov4cNCi0gWyBdIOaUueS6huaOkuebmOe7k+aenOeahO+8jOmZhOS4iuWvueeFp+ivgeaNru+8iOWHuuWkhO+8jOaIluWFtuS7luaOkuebmOi9r+S7tueahOaIquWbvu+8ie+8jOW5tuWcqCBgc2NyaXB0cy9yZWdyZXNzaW9uL2Ag5Yqg5LqG5Zue5b2S5rWL6K+V44CB55m76K6w5YiwIGBwYWNrYWdlLmpzb25gIOeahCBgdGVzdGANCi0gWyBdIOS4gOS4qiBQUiDlj6rlgZrkuIDku7bkuosNCi0gWyBdIOayoeacieaPkOS6pCBgLmVudi5sb2NhbGDjgIHlr4bpkqXjgIHku5bkurrnmoTlh7rnlJ/kv6Hmga/nrYnpmpDnp4HmlbDmja4NCg==

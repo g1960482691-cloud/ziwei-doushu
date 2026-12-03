@@ -1,18 +1,1 @@
----
-name: 其他问题 / Other
-about: 以上几类都不合适时使用；怎么用、想交流请到讨论区
-title: ""
-labels: []
----
-
-<!--
-先看一眼：
-- 觉得盘排得不对 → 用「排盘结果疑问」模板（要附出生信息和对照结果）
-- 代码报错 → 用「程序问题」模板
-- 使用问题、想法交流 → 讨论区 https://github.com/Renhuai123/ziwei-doushu/discussions
-请勿贴出手机号、验证码或他人的生辰等隐私信息。
--->
-
-## 想说的事
-
-## 相关信息（截图、链接、环境）
+LS0tDQpuYW1lOiDlhbbku5bpl67popggLyBPdGhlcg0KYWJvdXQ6IOS7peS4iuWHoOexu+mDveS4jeWQiOmAguaXtuS9v+eUqO+8m+aAjuS5iOeUqOOAgeaDs+S6pOa1geivt+WIsOiuqOiuuuWMug0KdGl0bGU6ICIiDQpsYWJlbHM6IFtdDQotLS0NCg0KPCEtLQ0K5YWI55yL5LiA55y877yaDQotIOinieW+l+ebmOaOkuW+l+S4jeWvuSDihpIg55So44CM5o6S55uY57uT5p6c55aR6Zeu44CN5qih5p2/77yI6KaB6ZmE5Ye655Sf5L+h5oGv5ZKM5a+554Wn57uT5p6c77yJDQotIOS7o+eggeaKpemUmSDihpIg55So44CM56iL5bqP6Zeu6aKY44CN5qih5p2/DQotIOS9v+eUqOmXrumimOOAgeaDs+azleS6pOa1gSDihpIg6K6o6K665Yy6IGh0dHBzOi8vZ2l0aHViLmNvbS9SZW5odWFpMTIzL3ppd2VpLWRvdXNodS9kaXNjdXNzaW9ucw0K6K+35Yu/6LS05Ye65omL5py65Y+344CB6aqM6K+B56CB5oiW5LuW5Lq655qE55Sf6L6w562J6ZqQ56eB5L+h5oGv44CCDQotLT4NCg0KIyMg5oOz6K+055qE5LqLDQoNCiMjIOebuOWFs+S/oeaBr++8iOaIquWbvuOAgemTvuaOpeOAgeeOr+Wig++8iQ0K

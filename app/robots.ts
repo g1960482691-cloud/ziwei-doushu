@@ -1,18 +1,1 @@
-import type { MetadataRoute } from 'next';
-import { SITE_URL } from '@/lib/site';
-
-const BASE_URL = SITE_URL;
-
-export default function robots(): MetadataRoute.Robots {
-  return {
-    rules: [
-      {
-        userAgent: '*',
-        allow: '/',
-        disallow: ['/api/', '/preview-versions/'],
-      },
-    ],
-    sitemap: `${BASE_URL}/sitemap.xml`,
-    host: BASE_URL,
-  };
-}
+aW1wb3J0IHR5cGUgeyBNZXRhZGF0YVJvdXRlIH0gZnJvbSAnbmV4dCc7DQppbXBvcnQgeyBTSVRFX1VSTCB9IGZyb20gJ0AvbGliL3NpdGUnOw0KDQpjb25zdCBCQVNFX1VSTCA9IFNJVEVfVVJMOw0KDQpleHBvcnQgZGVmYXVsdCBmdW5jdGlvbiByb2JvdHMoKTogTWV0YWRhdGFSb3V0ZS5Sb2JvdHMgew0KICByZXR1cm4gew0KICAgIHJ1bGVzOiBbDQogICAgICB7DQogICAgICAgIHVzZXJBZ2VudDogJyonLA0KICAgICAgICBhbGxvdzogJy8nLA0KICAgICAgICBkaXNhbGxvdzogWycvYXBpLycsICcvcHJldmlldy12ZXJzaW9ucy8nXSwNCiAgICAgIH0sDQogICAgXSwNCiAgICBzaXRlbWFwOiBgJHtCQVNFX1VSTH0vc2l0ZW1hcC54bWxgLA0KICAgIGhvc3Q6IEJBU0VfVVJMLA0KICB9Ow0KfQ0K
